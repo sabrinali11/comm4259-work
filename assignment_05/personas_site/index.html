@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Personas</title>
+<style>
+  /* basic reset and page font */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: #f4f5f7;
+    color: #222;
+    line-height: 1.5;
+  }
+
+  /* page header with title and summary sentence */
+  header {
+    background: #1e3a5f;
+    color: #fff;
+    padding: 32px 20px 28px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 10px;
+    font-size: 1.8rem;
+  }
+  header p {
+    margin: 0 auto;
+    max-width: 720px;
+    font-size: 1rem;
+    color: #d8e2ef;
+  }
+
+  /* grid of persona cards */
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 20px 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
+  /* individual card styling */
+  .card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+  }
+  .card-body {
+    padding: 18px 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+  }
+  .card h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #1e3a5f;
+  }
+  .cluster-size {
+    display: inline-block;
+    align-self: flex-start;
+    background: #e8eef5;
+    color: #1e3a5f;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .card h3 {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6b7280;
+  }
+  .card p {
+    margin: 2px 0 0;
+    font-size: 0.95rem;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.85rem;
+    color: #777;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Online Course Retailer: Customer Personas</h1>
+  <p>We used k-means clustering (k = 5) on customer data from Clustering_Lab11.csv to identify five customer segments for an online course retailer.</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <img src="theo.aiml.png" alt="Tradhusband Theo persona">
+    <div class="card-body">
+      <h2>Tradhusband Theo &ndash; the old and steady shopper</h2>
+      <span class="cluster-size">Cluster 0 &middot; 1,024 customers</span>
+      <h3>Description</h3>
+      <p>Theo represents the oldest segment, with an average birth year of 1946. Email reach is 0%, 99.3% are flagged for mail, and 96.2% bought only physical products.</p>
+      <h3>Marketing strategy</h3>
+      <p>Mail a magazine/newspaper featuring Better Living, Science, and Religion DVD sets. Include a phone number and mail-in order form, and test a bundle discount.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="claire.aiml.png" alt="Curious Claire persona">
+    <div class="card-body">
+      <h2>Curious Claire &ndash; the book lover</h2>
+      <span class="cluster-size">Cluster 1 &middot; 855 customers</span>
+      <h3>Description</h3>
+      <p>This segment is 99.5% women and 100% reachable by email. It leads in Literature purchases, averaging 0.22 courses per customer versus 0.12&ndash;0.19 in the other clusters. About 90.8% bought only physical products.</p>
+      <h3>Marketing strategy</h3>
+      <p>Send a monthly book-club email that pairs a Literature DVD set with a short reading list. Include a free streaming lecture so customers can try the digital format.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="stan.aiml.png" alt="Steadfast Stan persona">
+    <div class="card-body">
+      <h2>Steadfast Stan &ndash; the nerd</h2>
+      <span class="cluster-size">Cluster 2 &middot; 1,288 customers</span>
+      <h3>Description</h3>
+      <p>The largest segment is 99.8% men and 100% reachable by email. It has the highest share in the top recorded net-worth category (20.7%), and customers averaged about 0.33 courses each in Math and Science.</p>
+      <h3>Marketing strategy</h3>
+      <p>Email offers for premium Math and Science DVD sets. Use purchase history to suggest the next course in a series or offer early access to new releases.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="unkown.aiml.png" alt="Unknown persona">
+    <div class="card-body">
+      <h2>Unknown</h2>
+      <span class="cluster-size">Cluster 3 &middot; 891 customers</span>
+      <h3>Description</h3>
+      <p>Every customer in this group has gender recorded as Unknown. About 99.7% share one income category, and 99.2% share one net-worth category. This pattern suggests that some demographic fields may have been filled with default values.</p>
+      <h3>Marketing strategy</h3>
+      <p>Use purchase history to recommend courses. Send emails to the 76.7% who are reachable by email and mail catalogs to the remaining customers who are flagged for mail.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="jordan.aiml.png" alt="Jordan persona">
+    <div class="card-body">
+      <h2>Jordan who loves his family</h2>
+      <span class="cluster-size">Cluster 4 &middot; 1,042 customers</span>
+      <h3>Description</h3>
+      <p>This is the youngest group, with an average birth year of 1962, and everyone has children at home. They averaged 0.128 High School courses per customer, more than twice the rate of any other cluster. They also had the highest share of digital-only buyers at 17.9%.</p>
+      <h3>Marketing strategy</h3>
+      <p>Send a back-to-school email offering a family bundle with High School courses for students and Business and Economics courses for parents. Feature the streaming bundle and offer a DVD option in the same email.</p>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  Assignment 5 &mdash; COMM 4259
+</footer>
+
+</body>
+</html>
