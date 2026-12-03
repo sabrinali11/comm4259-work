@@ -1,0 +1,8 @@
+# AI Usage Log — Assignment 5
+
+| Date | Tool | Part of assignment | What I asked for | What it produced | What I checked / changed |
+|---|---|---|---|---|---|
+| 2026-12-02 | Claude Code | Q3 (website) | Build a one-page persona showcase website in `personas_site/`, using the names, images, descriptions, cluster sizes, and marketing strategies from my own Q2 answer in the notebook. | `personas_site/index.html` (HTML + CSS) with one card per persona, the five images copied into the folder, and the required k-means/k=5/dataset summary sentence near the top. | Confirmed there were exactly 5 persona cards, that every `img src` in the HTML pointed to a file actually present in `personas_site/`, and that all five images were under 2 MB. Opened `index.html` directly in the browser to verify it rendered correctly without a server. |
+| 2026-12-02 | Claude Code | Q3 (website) | Restyle the site to look more modern, using an Apple-style "glass UI" (glassmorphism) look. | Rewrote the page's CSS: a blurred gradient background, frosted/translucent glass cards and header with backdrop blur, hover effects, and a dark-mode variant. No text content was changed. | Re-checked that all persona text, images, and the summary sentence were unchanged after the restyle; confirmed the page still opens correctly via `file://` with no external dependencies. |
+
+**I did not use generative AI for Q1 or Q2.** All AI use for this assignment was limited to Q3 (writing the HTML/CSS of the showcase website), as permitted by the assignment instructions. The full chat history of this Claude Code session is saved in `ai_sessions/assignment_05_session.md`.
